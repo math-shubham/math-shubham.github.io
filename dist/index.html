@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f2">
+  <title>Shubham Upadhyay | Computational Mathematics</title>
+  <meta name="description" content="Shubham Upadhyay is a doctoral researcher in mathematics at Mahindra University, studying high-order numerical methods for hyperbolic conservation laws.">
+  <link rel="icon" type="image/png" href="assets/wave-mark.png">
+  <link rel="canonical" href="https://math-shubham.github.io/">
+  <meta name="author" content="Shubham Upadhyay">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Shubham Upadhyay | Computational Mathematics">
+  <meta property="og:description" content="Doctoral researcher in mathematics at Mahindra University, studying high-order numerical methods for hyperbolic conservation laws.">
+  <meta property="og:url" content="https://math-shubham.github.io/">
+  <meta property="og:image" content="https://math-shubham.github.io/assets/streamlines.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shubham Upadhyay",
+    "url": "https://math-shubham.github.io/",
+    "jobTitle": "Doctoral Researcher in Mathematics",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "Mahindra University", "address": "Hyderabad, India"},
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "University of Allahabad"},
+      {"@type": "CollegeOrUniversity", "name": "Ewing Christian College"}
+    ],
+    "knowsAbout": ["Hyperbolic conservation laws", "WENO schemes", "Relativistic hydrodynamics", "Magnetohydrodynamics", "Numerical analysis"],
+    "email": "mailto:shubham.u266@gmail.com",
+    "sameAs": ["https://orcid.org/0009-0000-7846-003X", "https://github.com/math-shubham"]
+  }
+  </script>
+  <link rel="preload" href="assets/pt-serif.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav-row">
+      <a class="identity" href="#top" aria-label="Shubham Upadhyay, home"><img src="assets/wave-mark.png" width="42" height="38" alt="">S. Upadhyay</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#papers">Papers</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="cv-link" href="assets/shubham-upadhyay-cv.pdf" download><span class="doc-icon" aria-hidden="true"></span>Download CV</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="intro">
+        <p class="eyebrow rule">Computational mathematics</p>
+        <h1 id="hero-title">Shubham<br><em>Upadhyay</em></h1>
+        <p class="role">Doctoral researcher at Mahindra University</p>
+        <p class="bio">I develop high-order numerical methods for the equations that describe conservation and flow, from shock waves to relativistic fluids.</p>
+        <div class="intro-links">
+          <a class="button primary" href="#papers">Research papers</a>
+          <a class="button text-button" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="field">
+        <div class="field-panel">
+          <div class="field-top">
+            <span class="plot-title"><span class="plot-key" aria-hidden="true">∿</span>Flow field</span>
+            <span class="plot-dim">2D / x, y</span>
+          </div>
+          <div class="plot-area">
+            <img id="field-image" src="assets/streamlines.webp" width="1400" height="940" fetchpriority="high" alt="Streamlines loop around two counter-rotating vortices. The brightest area lies between their centers.">
+            <div class="grid" aria-hidden="true"></div>
+            <span class="cross cross-a" aria-hidden="true"></span>
+            <span class="cross cross-b" aria-hidden="true"></span>
+            <span class="cross cross-c" aria-hidden="true"></span>
+            <span class="cross cross-d" aria-hidden="true"></span>
+          </div>
+          <div class="plot-controls">
+            <div class="modes" role="group" aria-label="Flow field view" hidden>
+              <button type="button" data-view="streamlines" aria-pressed="true">Streamlines</button>
+              <button type="button" data-view="vorticity" aria-pressed="false">Vorticity</button>
+            </div>
+            <span class="legend" id="legend">Relative speed<span class="colorbar"></span></span>
+          </div>
+        </div>
+        <figcaption><span class="caption-rule" aria-hidden="true"></span>Illustrative flow field of a counter-rotating vortex pair.</figcaption>
+      </figure>
+    </section>
+
+    <section id="research" class="research section-rule" aria-labelledby="research-title">
+      <div class="wrap">
+        <h2 id="research-title">Research interests</h2>
+        <div class="interests">
+          <article>
+            <img src="assets/conservation.png" width="63" height="53" alt="">
+            <h3>Conservation laws</h3>
+            <p>Computational methods for hyperbolic partial differential equations, where smooth solutions can develop sharp discontinuities.</p>
+          </article>
+          <article>
+            <img src="assets/reconstruction.png" width="63" height="53" alt="">
+            <h3>High-order schemes</h3>
+            <p>Weighted essentially non-oscillatory (WENO) reconstructions and entropy-stable schemes for resolving waves and shocks.</p>
+          </article>
+          <article>
+            <img src="assets/hydrodynamics.png" width="63" height="53" alt="">
+            <h3>Relativistic fluids</h3>
+            <p>Relativistic hydrodynamics and magnetohydrodynamics, including numerical schemes that preserve physical constraints.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="papers" class="papers section-rule" aria-labelledby="papers-title">
+      <div class="wrap split">
+        <div class="side-heading"><h2 id="papers-title">Research papers</h2><a class="underlink" href="https://orcid.org/0009-0000-7846-003X">View ORCID profile</a></div>
+        <div class="paper-list">
+          <article>
+            <span class="status">Under review</span>
+            <h3>Constraint preserving AFD-WENO schemes for relativistic hydrodynamics with general equations of state</h3>
+            <p><strong>Shubham Upadhyay</strong>, Pramodit Mishra, Rakesh Kumar, and Biswarup Biswas</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching" class="teaching section-rule" aria-labelledby="teaching-title">
+      <div class="wrap split">
+        <div class="side-heading"><h2 id="teaching-title">Teaching</h2><p>Department of Mathematics<br>Mahindra University</p></div>
+        <dl class="records courses">
+          <div><dt>Fall 2026</dt><dd><p class="course-code">MA1101</p><h3>Calculus</h3><p>Teaching Assistant</p></dd></div>
+          <div><dt>Spring 2026</dt><dd><p class="course-code">MA2221</p><h3>Foundational Mathematics for Machine Learning</h3><p>Lab Instructor</p></dd></div>
+          <div><dt>Spring 2025</dt><dd><p class="course-code">MA2201</p><h3>Numerical Methods</h3><p>Lab Instructor</p></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="background section-rule" aria-labelledby="background-title">
+      <div class="wrap">
+        <h2 id="background-title">Academic background</h2>
+        <div class="background-grid">
+          <div>
+            <h3 class="subhead">Education</h3>
+            <dl class="records">
+              <div><dt>2024–present</dt><dd><h4>PhD in Mathematics</h4><p>Mahindra University, Hyderabad<br>Supervisor · Dr. Biswarup Biswas</p><p class="fellowship">Mahindra University PhD Fellowship, 2024</p></dd></div>
+              <div><dt>2022</dt><dd><h4>MSc in Mathematics</h4><p>University of Allahabad</p></dd></div>
+              <div><dt>2020</dt><dd><h4>BSc in Physics, Electronics, and Mathematics</h4><p>Ewing Christian College</p></dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3 class="subhead">Conferences &amp; schools</h3>
+            <dl class="records">
+              <div><dt>6–8 Jul 2026</dt><dd><h4>4th International Conference on Recent Advances in Applied Mathematics</h4><p>Paper presentation · IIT Hyderabad</p></dd></div>
+              <div><dt>16–27 Dec 2024</dt><dd><h4>ATM School on Numerical Methods for Hyperbolic Conservation Laws</h4><p>Participant · IIPE Visakhapatnam</p></dd></div>
+            </dl>
+            <div class="tools"><h3 class="subhead">Scientific computing</h3><p>C, Python, Julia, MATLAB, PLUTO, PETSc, MPI, Linux, and Git</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="contact">
+    <div class="wrap">
+      <div class="contact-row">
+        <div><h2>Get in touch</h2><p>Department of Mathematics<br>Mahindra University · Hyderabad, India</p></div>
+        <div class="contact-links"><a class="email" href="mailto:shubham.u266@gmail.com">shubham.u266@gmail.com</a><div class="profile-links"><a href="https://github.com/math-shubham">GitHub</a><a href="https://orcid.org/0009-0000-7846-003X">ORCID</a><a href="assets/shubham-upadhyay-cv.pdf" download>CV (PDF)</a></div></div>
+      </div>
+      <div class="footer-line"><span>Shubham Upadhyay</span><a href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
