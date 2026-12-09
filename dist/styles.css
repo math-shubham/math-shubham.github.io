@@ -117,6 +117,7 @@ h3 { font-size: 1.55rem; line-height: 1.3; letter-spacing: -.035em; }
 .course-notes .subhead { margin-bottom: .75rem; }
 .course-notes h4 { font-size: clamp(1.34rem,1.8vw,1.8rem); line-height: 1.3; letter-spacing: -.02em; }
 .course-notes .course-code { margin: 0 0 .3rem; color: var(--green); font-size: .81rem; }
+.course-notes .ta-role { margin-bottom: .7rem; font-family: var(--serif); font-size: 1.08rem; font-style: italic; color: var(--ink); }
 .course-meta { margin-block: 1rem; }
 .course-meta > div { display: grid; grid-template-columns: minmax(9rem,.6fr) 2fr; gap: 1rem; padding-block: .4rem; border-top: 1px solid var(--line); }
 .course-meta dt { font: .8rem/1.6 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--green); padding-top: .1rem; }
