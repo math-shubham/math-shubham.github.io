@@ -27,7 +27,7 @@
       {"@type": "CollegeOrUniversity", "name": "University of Allahabad"},
       {"@type": "CollegeOrUniversity", "name": "Ewing Christian College"}
     ],
-    "knowsAbout": ["Hyperbolic conservation laws", "WENO schemes", "Relativistic hydrodynamics", "Magnetohydrodynamics", "Numerical analysis"],
+    "knowsAbout": ["Hyperbolic conservation laws", "WENO schemes", "Entropy-stable schemes", "Relativistic hydrodynamics", "Magnetohydrodynamics", "Numerical analysis"],
     "email": "mailto:shubham.u266@gmail.com",
     "subjectOf": {"@type": "CreativeWork", "name": "Lecture notes: MA4110/MA5020 Computational Methods for Fluid Flow", "url": "https://github.com/math-shubham/conservation-laws-notes"},
     "sameAs": ["https://orcid.org/0009-0000-7846-003X", "https://github.com/math-shubham"]
@@ -95,19 +95,32 @@
         <p class="research-lead">My research focuses on developing accurate, stable, and efficient numerical methods for nonlinear partial differential equations, with particular emphasis on hyperbolic conservation laws and applications in computational fluid dynamics.</p>
         <div class="interests">
           <article>
-            <img src="assets/conservation.png" width="63" height="53" alt="">
-            <h3>Conservation laws</h3>
-            <p>Computational methods for hyperbolic partial differential equations, where smooth solutions can develop sharp discontinuities.</p>
+            <div class="interest-head"><span class="glyph" aria-hidden="true">&nabla;&middot;</span><span class="index">01</span></div>
+            <h3>Hyperbolic conservation laws</h3>
+            <p class="eq" aria-label="partial u over partial t plus divergence of F of u equals zero">&part;<sub>t</sub><i>u</i> + &nabla;&middot;<i>F</i>(<i>u</i>) = 0</p>
+            <p>Nonlinear systems of PDEs in which smooth initial data can develop shocks, contact discontinuities, and rarefaction waves, so solutions must be understood in the weak sense.</p>
+            <ul class="tags"><li>Weak solutions</li><li>Riemann problems</li><li>Finite volume</li></ul>
           </article>
           <article>
-            <img src="assets/reconstruction.png" width="63" height="53" alt="">
-            <h3>High-order schemes</h3>
-            <p>Weighted essentially non-oscillatory (WENO) reconstructions and entropy-stable schemes for resolving waves and shocks.</p>
+            <div class="interest-head"><span class="glyph" aria-hidden="true">&omega;<sub>k</sub></span><span class="index">02</span></div>
+            <h3>High-order WENO schemes</h3>
+            <p class="eq" aria-label="u at i plus one half equals the sum over k of omega k times u k at i plus one half"><i>u</i><sub><i>i</i>+&frac12;</sub> = &sum;<sub><i>k</i></sub> &omega;<sub><i>k</i></sub> <i>u</i><sup>(<i>k</i>)</sup><sub><i>i</i>+&frac12;</sub></p>
+            <p>Weighted essentially non-oscillatory reconstructions, including alternative finite difference (AFD-WENO) formulations, coupled with SSP Runge&ndash;Kutta time integration.</p>
+            <ul class="tags"><li>AFD-WENO</li><li>SSP-RK</li><li>Riemann solvers</li></ul>
           </article>
           <article>
-            <img src="assets/hydrodynamics.png" width="63" height="53" alt="">
-            <h3>Relativistic fluids</h3>
-            <p>Relativistic hydrodynamics and magnetohydrodynamics, including numerical schemes that preserve physical constraints.</p>
+            <div class="interest-head"><span class="glyph" aria-hidden="true">&eta;</span><span class="index">03</span></div>
+            <h3>Entropy stability</h3>
+            <p class="eq" aria-label="partial eta over partial t plus divergence of q is at most zero">&part;<sub>t</sub>&eta;(<i>u</i>) + &nabla;&middot;<i>q</i>(<i>u</i>) &le; 0</p>
+            <p>Schemes that satisfy a discrete entropy inequality, selecting the physically relevant weak solution and providing nonlinear stability.</p>
+            <ul class="tags"><li>Entropy inequality</li><li>Entropy-stable WENO</li><li>Nonlinear stability</li></ul>
+          </article>
+          <article>
+            <div class="interest-head"><span class="glyph" aria-hidden="true">&gamma;</span><span class="index">04</span></div>
+            <h3>Relativistic hydrodynamics &amp; MHD</h3>
+            <p class="eq" aria-label="density greater than zero, pressure greater than zero, speed less than one">&rho; &gt; 0, &nbsp;<i>p</i> &gt; 0, &nbsp;|<i>v</i>| &lt; 1</p>
+            <p>Physical-constraint-preserving schemes for relativistic hydrodynamics and magnetohydrodynamics with general equations of state, for astrophysical flows near the speed of light.</p>
+            <ul class="tags"><li>RHD / RMHD</li><li>Positivity preserving</li><li>General EOS</li></ul>
           </article>
         </div>
       </div>
